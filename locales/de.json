@@ -1,4 +1,11 @@
 {
+  "启用自定义转码": "Benutzerdefinierte Transkodierung aktivieren",
+  "覆盖播放器音质设置，由服务器转码。": "Serverseitige Transkodierung statt der Player-Qualität verwenden.",
+  "最大比特率（kbps）": "Maximale Bitrate (kbps)",
+  "例如 320。填 0 或留空表示不限制。": "Beispiel: 320. Für kein Limit 0 eingeben oder leer lassen.",
+  "转码格式": "Zielformat",
+  "例如 mp3、opus、aac。留空由服务器决定。": "Beispiele: mp3, opus, aac. Leer lassen für die Serverauswahl.",
+  "Enter a non-negative integer for the maximum bitrate": "Die maximale Bitrate muss eine ganze Zahl ab 0 sein.",
   "服务器地址": "Serveradresse",
   "用户名": "Benutzername",
   "密码": "Passwort",

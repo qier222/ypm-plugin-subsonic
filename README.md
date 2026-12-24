@@ -25,6 +25,7 @@ Official Subsonic music source plugin for [YesPlayMusic](https://github.com/qier
 - Direct playback (High / Lossless) or 192 kbps MP3 transcoding (Standard), with scrobbling
 - Lyrics (OpenSubsonic timed lyrics when supported, falling back to plain lyrics)
 - Multi-language support
+- Customize the server-side transcoding format and maximum bitrate in Plugin Settings
 
 ## License
 

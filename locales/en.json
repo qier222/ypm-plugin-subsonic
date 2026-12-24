@@ -1,4 +1,10 @@
 {
+  "启用自定义转码": "Enable custom transcoding",
+  "覆盖播放器音质设置，由服务器转码。": "Override player quality with server-side transcoding.",
+  "最大比特率（kbps）": "Maximum bitrate (kbps)",
+  "例如 320。填 0 或留空表示不限制。": "Example: 320. Enter 0 or leave blank for no limit.",
+  "转码格式": "Transcoding format",
+  "例如 mp3、opus、aac。留空由服务器决定。": "Examples: mp3, opus, aac. Leave blank to let the server choose.",
   "服务器地址": "Server address",
   "用户名": "Username",
   "密码": "Password",

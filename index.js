@@ -313,6 +313,16 @@ export async function savedAlbums({ offset = 0 } = {}) {
 // ── Listening ──
 
 export async function stream({ id, quality = "high" }) {
+  if (host.setting("transcodeEnabled") === "true") {
+    const bitrate = host.setting("transcodeBitrate").trim();
+    if (!/^\d*$/.test(bitrate) || !Number.isSafeInteger(Number(bitrate))) {
+      throw fail("setup", t("Enter a non-negative integer for the maximum bitrate"));
+    }
+    const format = host.setting("transcodeFormat").trim().toLowerCase();
+    // The server decides the actual output quality.
+    return { url: url("stream", { id, maxBitRate: Number(bitrate), format }) };
+  }
+
   // "standard" asks the server to transcode down; otherwise the file as it is.
   const params = quality === "standard" ? { id, maxBitRate: 192, format: "mp3" } : { id, format: "raw" };
   return { url: url("stream", params), quality };

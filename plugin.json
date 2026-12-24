@@ -1,7 +1,7 @@
 {
   "id": "subsonic",
   "name": "Subsonic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "YesPlayMusic",
   "description": "连接 Navidrome 等 Subsonic 服务器",
   "minAppVersion": "3.0.0",
@@ -24,6 +24,22 @@
       "label": "用明文密码登录",
       "type": "boolean",
       "help": "服务器不支持令牌登录时打开（例如接了 LDAP 的服务器）。密码会出现在每个请求里，请只在 HTTPS 下使用。"
+    },
+    {
+      "key": "transcodeEnabled",
+      "label": "启用自定义转码",
+      "type": "boolean",
+      "help": "覆盖播放器音质设置，由服务器转码。"
+    },
+    {
+      "key": "transcodeBitrate",
+      "label": "最大比特率（kbps）",
+      "help": "例如 320。填 0 或留空表示不限制。"
+    },
+    {
+      "key": "transcodeFormat",
+      "label": "转码格式",
+      "help": "例如 mp3、opus、aac。留空由服务器决定。"
     }
   ],
   "navigation": [{ "builtin": "liked" }, { "builtin": "savedAlbums" }]
